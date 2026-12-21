@@ -1,0 +1,645 @@
+<!doctype html>
+<html lang="am" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ras Mohammed — Logic, Philosophy &amp; Comparative Religion</title>
+    <meta
+      name="description"
+      content="Explore Ras Mohammed's scholarly articles, Q&amp;A, and comparative religion studies proving God's existence through logic, philosophy, and scriptures."
+    />
+    <meta name="author" content="Ras Mohammed (@rasmohammed1)" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#064E3B" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Ras Mohammed" />
+    <meta property="og:title" content="Ras Mohammed — Logic, Philosophy &amp; Comparative Religion" />
+    <meta
+      property="og:description"
+      content="Proving God's existence through logic, philosophy, comparative religion, and scriptural analysis in Amharic, Afaan Oromo, and English."
+    />
+    <meta property="og:image" content="/src/assets/images/hero_scholar_arch_1797857648325.jpg" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:creator" content="@rasmohammed1" />
+    <meta name="twitter:title" content="Ras Mohammed — Logic, Philosophy &amp; Comparative Religion" />
+    <meta
+      name="twitter:description"
+      content="Scholarly articles, scriptural analysis, and Q&amp;A on logic, philosophy, and comparative religion."
+    />
+    <meta name="twitter:image" content="/src/assets/images/hero_scholar_arch_1797857648325.jpg" />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Ras Mohammed",
+        "alternateName": "@rasmohammed1",
+        "description": "Proving God's Existence through Logic, Philosophy & Scriptures.",
+        "inLanguage": ["am", "om", "en"],
+        "author": {
+          "@type": "Person",
+          "name": "Ras Mohammed",
+          "sameAs": ["http://linkin1.com/Rasmohammed"]
+        }
+      }
+    </script>
+
+    <!-- Fonts: Preconnect + minimal weights with display=swap -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;600;700&family=Noto+Naskh+Arabic:wght@400;700&family=Noto+Sans+Ethiopic:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Supabase CDN (auto-connects with the configured public publishable key) -->
+    <meta name="supabase-url" content="https://smbyuiqahwbbqrosshoq.supabase.co" />
+    <meta name="supabase-key" content="sb_publishable_e_5pM0p7L8Afp5akddLK6A_6CQt8dAN" />
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+
+    <!-- Core Stylesheet -->
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <!-- Mobile / Tablet Single-Row Glass Header (< 1024px) -->
+    <header class="mobile-header" id="mobileHeader" aria-label="Primary mobile navigation">
+      <button type="button" class="mobile-brand" id="mobileBrandBtn" aria-label="Go to homepage">
+        <span class="mini-crest" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="32" height="32" rx="9" fill="#064E3B" stroke="#D97706" stroke-width="1.4" />
+            <path d="M18 7L20.4 15.6L29 18L20.4 20.4L18 29L15.6 20.4L7 18L15.6 15.6L18 7Z" fill="none" stroke="#F59E0B" stroke-width="1.25" />
+            <path d="M12.2 21.5C14.2 20.4 16.3 20.6 18 22.1C19.7 20.6 21.8 20.4 23.8 21.5V14.5C21.8 13.4 19.7 13.6 18 15.1C16.3 13.6 14.2 13.4 12.2 14.5V21.5Z" stroke="#FAF9F6" stroke-width="1.1" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="mobile-brand-text">Ras Mohammed</span>
+      </button>
+
+      <div class="mobile-controls">
+        <div class="lang-switch lang-switch-compact" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn" data-lang="am" aria-pressed="true">አማ</button>
+          <button type="button" class="lang-btn" data-lang="om" aria-pressed="false">Oro</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button
+          type="button"
+          class="menu-trigger"
+          id="mobileMenuBtn"
+          aria-label="Open categories menu"
+          aria-expanded="false"
+          aria-controls="sidebarDrawer"
+        >
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <circle cx="12" cy="5.2" r="2"></circle>
+            <circle cx="12" cy="12" r="2"></circle>
+            <circle cx="12" cy="18.8" r="2"></circle>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Backdrop Overlay for Mobile Drawer -->
+    <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+
+    <div class="app-shell">
+      <!-- Fixed Left Emerald Glass Sidebar (Desktop >= 1024px) & Slide-Over Drawer (Mobile < 1024px) -->
+      <aside class="sidebar" id="sidebarDrawer" aria-label="Categories and navigation">
+        <div class="sidebar-inner">
+          <div class="sidebar-brand-row">
+            <button type="button" class="sidebar-brand" id="sidebarBrandBtn">
+              <div class="sidebar-emblem" aria-hidden="true">
+                <img
+                  src="/src/assets/images/scholar_crest_seal_1797857647273.jpg"
+                  alt=""
+                  width="44"
+                  height="44"
+                  loading="eager"
+                  referrerpolicy="no-referrer"
+                  class="crest-img"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                />
+                <span class="crest-fallback">
+                  <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" width="28" height="28">
+                    <circle cx="20" cy="20" r="17" stroke="#F59E0B" stroke-width="1.4" />
+                    <path d="M20 6L23 17L34 20L23 23L20 34L17 23L6 20L17 17L20 6Z" stroke="#F59E0B" stroke-width="1.2" />
+                    <circle cx="20" cy="20" r="3" fill="#FAF9F6" />
+                  </svg>
+                </span>
+              </div>
+              <div class="sidebar-brand-meta">
+                <span class="sidebar-brand-name">Ras Mohammed</span>
+                <span class="sidebar-brand-handle">@rasmohammed1</span>
+              </div>
+            </button>
+            <button type="button" class="drawer-close" id="drawerCloseBtn" aria-label="Close menu">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <path d="M18 6L6 18M6 6l12 12"></path>
+              </svg>
+            </button>
+          </div>
+
+          <!-- Desktop Language Switcher -->
+          <div class="sidebar-section-block">
+            <div class="lang-switch" role="group" aria-label="Interface and feed language">
+              <button type="button" class="lang-btn" data-lang="am" aria-pressed="true">አማርኛ</button>
+              <button type="button" class="lang-btn" data-lang="om" aria-pressed="false">Oromoo</button>
+              <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+            </div>
+          </div>
+
+          <!-- Quick Utility Controls -->
+          <div class="sidebar-quick-links">
+            <button type="button" class="quick-link is-active" id="navHomeBtn">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 10.5L12 3l9 7.5"></path>
+                <path d="M5 9.5V20h14V9.5"></path>
+              </svg>
+              <span data-i18n="navHome">Home</span>
+            </button>
+
+            <button type="button" class="quick-link" id="themeToggleBtn" aria-pressed="false">
+              <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+              </svg>
+              <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"></path>
+              </svg>
+              <span id="themeToggleLabel" data-i18n="modeDark">Deep Scholar</span>
+            </button>
+          </div>
+
+          <div class="sidebar-divider"></div>
+
+          <!-- 20 Categories List -->
+          <div class="sidebar-categories-wrap">
+            <div class="sidebar-label" data-i18n="categoriesHeading">Main Categories</div>
+            <nav aria-label="20 Scholarly Categories">
+              <ul class="category-list" id="categoryList"></ul>
+            </nav>
+          </div>
+
+          <div class="sidebar-footer">
+            <a href="http://linkin1.com/Rasmohammed" target="_blank" rel="noopener noreferrer" class="sidebar-hub-link">
+              <span data-i18n="officialHub">Official Hub</span>
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7M9 7h8v8"></path>
+              </svg>
+            </a>
+            <a href="#admin" class="sidebar-admin-link" id="sidebarAdminLink" title="Admin Dashboard" aria-label="Admin Dashboard">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="4" y="11" width="16" height="10" rx="2"></rect>
+                <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main Reading Canvas -->
+      <main class="main-canvas" id="main-content">
+        <div class="canvas-inner">
+          <!-- Primary Public View (Home + Active Category + Feed) -->
+          <div id="publicView">
+            <!-- Hero Section -->
+            <section class="hero-card tilt-card" id="heroSection" aria-label="Introduction">
+              <div class="hero-media" aria-hidden="true">
+                <img
+                  src="/src/assets/images/hero_scholar_arch_1797857648325.jpg"
+                  alt=""
+                  width="1280"
+                  height="720"
+                  loading="eager"
+                  referrerpolicy="no-referrer"
+                  class="hero-bg-img"
+                  onerror="this.style.display='none';"
+                />
+                <div class="hero-scrim"></div>
+              </div>
+
+              <div class="hero-grid">
+                <div class="hero-copy">
+                  <p class="hero-kicker">Ras Mohammed <span aria-hidden="true">·</span> @rasmohammed1</p>
+                  <h1 class="hero-title" data-i18n="heroTitle">
+                    Proving God's Existence through Logic, Philosophy &amp; Scriptures
+                  </h1>
+                  <p class="hero-mission" data-i18n="heroMission">
+                    A dedicated scholarly platform presenting rigorous philosophical arguments, comparative scriptural analysis, and reasoned answers in Amharic, Afaan Oromo, and English.
+                  </p>
+                  <div class="hero-actions">
+                    <button type="button" class="btn btn-gold" id="exploreTopicsBtn">
+                      <span data-i18n="exploreTopics">Explore Topics</span>
+                      <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 5v14M5 12l7 7 7-7"></path>
+                      </svg>
+                    </button>
+                    <a
+                      href="http://linkin1.com/Rasmohammed"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn btn-ghost-light"
+                    >
+                      <span data-i18n="officialHub">Official Hub</span>
+                      <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M7 17L17 7M9 7h8v8"></path>
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+
+                <!-- Floating 3D Geometric Scholar Emblem (Zero Sectarian Symbols) -->
+                <div class="hero-emblem-wrap" aria-hidden="true">
+                  <div class="emblem-orbit">
+                    <svg class="emblem-svg" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <defs>
+                        <linearGradient id="goldRing" x1="0" y1="0" x2="220" y2="220" gradientUnits="userSpaceOnUse">
+                          <stop offset="0%" stop-color="#FDE68A" />
+                          <stop offset="48%" stop-color="#F59E0B" />
+                          <stop offset="100%" stop-color="#B45309" />
+                        </linearGradient>
+                        <radialGradient id="emblemGlow" cx="50%" cy="50%" r="50%">
+                          <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.28" />
+                          <stop offset="70%" stop-color="#065F46" stop-opacity="0.08" />
+                          <stop offset="100%" stop-color="#064E3B" stop-opacity="0" />
+                        </radialGradient>
+                      </defs>
+                      <circle cx="110" cy="110" r="102" fill="url(#emblemGlow)" />
+                      <circle cx="110" cy="110" r="88" stroke="url(#goldRing)" stroke-width="1.2" stroke-opacity="0.65" />
+                      <circle cx="110" cy="110" r="74" stroke="#FAF9F6" stroke-width="0.65" stroke-opacity="0.28" stroke-dasharray="3 6" />
+                      <!-- Geometric 8-point scholarly compass star -->
+                      <rect x="64" y="64" width="92" height="92" stroke="url(#goldRing)" stroke-width="1.15" stroke-opacity="0.72" />
+                      <rect x="64" y="64" width="92" height="92" transform="rotate(45 110 110)" stroke="url(#goldRing)" stroke-width="1.15" stroke-opacity="0.72" />
+                      <!-- Compass needle -->
+                      <path d="M110 38L116.5 110L110 182L103.5 110L110 38Z" stroke="url(#goldRing)" stroke-width="1.2" fill="#F59E0B" fill-opacity="0.16" />
+                      <path d="M38 110L110 103.5L182 110L110 116.5L38 110Z" stroke="url(#goldRing)" stroke-width="1.2" fill="#F59E0B" fill-opacity="0.1" />
+                      <!-- Stylized open manuscript -->
+                      <path d="M74 128C86 121 99 122 110 132C121 122 134 121 146 128V89C134 82 121 83 110 93C99 83 86 82 74 89V128Z" fill="#064E3B" fill-opacity="0.88" stroke="url(#goldRing)" stroke-width="1.7" stroke-linejoin="round" />
+                      <line x1="110" y1="93" x2="110" y2="132" stroke="url(#goldRing)" stroke-width="1.4" />
+                      <line x1="84" y1="97" x2="101" y2="99" stroke="#FAF9F6" stroke-opacity="0.65" stroke-width="1.1" stroke-linecap="round" />
+                      <line x1="84" y1="106" x2="101" y2="108" stroke="#FAF9F6" stroke-opacity="0.5" stroke-width="1.1" stroke-linecap="round" />
+                      <line x1="84" y1="115" x2="98" y2="116" stroke="#FAF9F6" stroke-opacity="0.4" stroke-width="1.1" stroke-linecap="round" />
+                      <line x1="119" y1="99" x2="136" y2="97" stroke="#FAF9F6" stroke-opacity="0.65" stroke-width="1.1" stroke-linecap="round" />
+                      <line x1="119" y1="108" x2="136" y2="106" stroke="#FAF9F6" stroke-opacity="0.5" stroke-width="1.1" stroke-linecap="round" />
+                      <line x1="122" y1="116" x2="136" y2="115" stroke="#FAF9F6" stroke-opacity="0.4" stroke-width="1.1" stroke-linecap="round" />
+                      <!-- Outer stars -->
+                      <circle cx="110" cy="24" r="2.2" fill="#FDE68A" />
+                      <circle cx="110" cy="196" r="2.2" fill="#FDE68A" />
+                      <circle cx="24" cy="110" r="2.2" fill="#FDE68A" />
+                      <circle cx="196" cy="110" r="2.2" fill="#FDE68A" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- About & Academic Credentials Strip (Two 3D-Elevated Cards) -->
+            <section class="credentials-strip" aria-label="Platform purpose and author background">
+              <article class="info-card tilt-card">
+                <p class="card-kicker" data-i18n="purposeKicker">Platform Purpose</p>
+                <h2 class="card-heading" data-i18n="purposeTitle">Rigorous Inquiry Across Faith &amp; Reason</h2>
+                <p class="card-prose" data-i18n="purposeBody">
+                  Dedicated to clarity in logic, philosophy, comparative religion, scriptural analysis, structured Q&amp;A, curated videos, and books examining life's ultimate questions.
+                </p>
+              </article>
+
+              <article class="info-card tilt-card">
+                <p class="card-kicker" data-i18n="credentialsKicker">Academic Background</p>
+                <h2 class="card-heading" data-i18n="credentialsTitle">Muslim Apologist &amp; Researcher</h2>
+                <p class="card-prose" data-i18n="credentialsBody">
+                  Graduated in Sharia, Comparative Religion, 5 Languages, Christianity, the Quran, and the Bible — bringing primary-text precision to interfaith and philosophical dialogue.
+                </p>
+              </article>
+            </section>
+
+            <!-- Active Category / Recent Articles Feed Section -->
+            <section class="feed-section" id="articlesSection" aria-label="Published articles">
+              <div class="feed-header">
+                <div class="feed-header-main">
+                  <p class="feed-eyebrow" id="feedEyebrow"></p>
+                  <h2 class="feed-title" id="feedTitle"></h2>
+                </div>
+
+                <div class="feed-toolbar">
+                  <!-- Feed Language Selector (explicitly shown when UI is English so users see which feed is active) -->
+                  <div class="feed-lang-toggle" id="englishFeedToggle" hidden>
+                    <span class="toolbar-label" data-i18n="showingFeed">Feed</span>
+                    <div class="segmented" role="group" aria-label="Select article feed language">
+                      <button type="button" class="seg-btn" data-feed-lang="am">አማርኛ</button>
+                      <button type="button" class="seg-btn" data-feed-lang="om">Oromoo</button>
+                    </div>
+                  </div>
+
+                  <div class="search-field">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <circle cx="11" cy="11" r="7"></circle>
+                      <path d="M20 20l-3.5-3.5"></path>
+                    </svg>
+                    <input
+                      type="search"
+                      id="articleSearchInput"
+                      class="search-input"
+                      placeholder="Search articles..."
+                      aria-label="Search published articles"
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <!-- Sub-category interactive filter bar (shown inside a category when sub-categories exist) -->
+              <div class="subcategory-bar" id="subCategoryBar" hidden aria-label="Sub-category filters">
+                <span class="subcategory-label" data-i18n="subCategoriesLabel">ንኡስ ርዕሶች</span>
+                <div class="subcategory-buttons" id="subCategoryButtons"></div>
+              </div>
+
+              <!-- Articles Grid or Dignified Empty State -->
+              <div id="articlesContainer" class="articles-grid" aria-live="polite"></div>
+
+              <!-- Browse Topics Grid (Shown on Home View so visitors can easily jump on mobile/desktop) -->
+              <div class="topics-directory" id="topicsDirectory">
+                <div class="directory-header">
+                  <h2 class="directory-title" data-i18n="allTopicsHeading">All 20 Scholarly Topics</h2>
+                  <p class="directory-subtitle" data-i18n="allTopicsSubtitle">Select a discipline to view dedicated articles and Q&amp;A.</p>
+                </div>
+                <div class="topics-grid" id="topicsGrid"></div>
+              </div>
+            </section>
+          </div>
+
+          <!-- Admin Dashboard View (#admin) -->
+          <section id="adminView" class="admin-view" hidden aria-label="Admin Dashboard">
+            <!-- Password Gate -->
+            <div id="adminGate" class="admin-gate-card">
+              <div class="gate-crest" aria-hidden="true">
+                <svg viewBox="0 0 40 40" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="8" y="18" width="24" height="16" rx="3"></rect>
+                  <path d="M13 18v-4a7 7 0 0 1 14 0v4"></path>
+                </svg>
+              </div>
+              <h1 class="gate-title">Author Workspace</h1>
+              <p class="gate-subtitle">Enter your passcode to publish, edit, or back up Amharic and Afaan Oromo articles.</p>
+              <form id="adminLoginForm" class="gate-form" autocomplete="off">
+                <label class="sr-only" for="adminPasswordInput">Admin passcode</label>
+                <input
+                  type="password"
+                  id="adminPasswordInput"
+                  class="text-input gate-input"
+                  placeholder="Enter passcode"
+                  required
+                  autocomplete="current-password"
+                />
+                <p id="adminLoginError" class="form-error" role="alert" hidden></p>
+                <div class="gate-actions">
+                  <button type="submit" class="btn btn-emerald">Unlock Dashboard</button>
+                  <button type="button" class="btn btn-outline" id="gateBackHomeBtn">Return Home</button>
+                </div>
+              </form>
+            </div>
+
+            <!-- Unlocked Admin Workspace -->
+            <div id="adminPanel" hidden>
+              <div class="admin-topbar">
+                <div>
+                  <p class="feed-eyebrow">Editorial Management</p>
+                  <h1 class="admin-heading">Publishing Dashboard</h1>
+                  <p class="admin-mode-line" id="storageModeSummary">Instant Mode · Saved locally in this browser</p>
+                </div>
+                <div class="admin-top-actions">
+                  <button type="button" class="btn btn-outline" id="adminBackHomeBtn">View Site</button>
+                  <button type="button" class="btn btn-outline" id="adminLockBtn">Lock</button>
+                </div>
+              </div>
+
+              <!-- Backup & Optional Cloud Sync Bar -->
+              <div class="admin-utility-row">
+                <div class="backup-actions">
+                  <button type="button" class="btn btn-outline btn-sm" id="exportJsonBtn">Export JSON</button>
+                  <label class="btn btn-outline btn-sm file-btn" for="importJsonInput">
+                    Import JSON
+                    <input type="file" id="importJsonInput" accept="application/json,.json" hidden />
+                  </label>
+                  <button type="button" class="btn btn-outline btn-sm" id="toggleSupabasePanelBtn" aria-expanded="false" aria-controls="supabasePanel">
+                    Supabase Cloud Sync
+                  </button>
+                </div>
+                <div class="admin-counts" id="adminStatsText"></div>
+              </div>
+
+              <!-- Collapsible Supabase Cloud Sync Panel -->
+              <div id="supabasePanel" class="supabase-panel" hidden>
+                <div class="supabase-panel-head">
+                  <div>
+                    <h2 class="panel-title">Supabase Cloud Sync</h2>
+                    <p class="panel-copy">
+                      Pre-connected to your Supabase project using your publishable key. Articles load automatically from the cloud and cache locally for instant speed.
+                    </p>
+                  </div>
+                  <a href="./supabase_setup.sql" download="supabase_setup.sql" class="btn btn-outline btn-sm">
+                    Download SQL Schema
+                  </a>
+                </div>
+
+                <form id="supabaseConfigForm" class="supabase-form">
+                  <div class="field-group">
+                    <label for="supabaseUrlInput" class="field-label">Supabase Project URL</label>
+                    <input
+                      type="url"
+                      id="supabaseUrlInput"
+                      class="text-input"
+                      value="https://smbyuiqahwbbqrosshoq.supabase.co"
+                      placeholder="https://smbyuiqahwbbqrosshoq.supabase.co"
+                    />
+                  </div>
+                  <div class="field-group">
+                    <label for="supabaseKeyInput" class="field-label">Supabase Publishable / Anon Key</label>
+                    <input
+                      type="password"
+                      id="supabaseKeyInput"
+                      class="text-input"
+                      value="sb_publishable_e_5pM0p7L8Afp5akddLK6A_6CQt8dAN"
+                      placeholder="Paste publishable or anon public key"
+                    />
+                  </div>
+                  <div class="supabase-actions">
+                    <button type="submit" class="btn btn-emerald btn-sm">Save &amp; Sync</button>
+                    <button type="button" class="btn btn-outline btn-sm" id="supabaseSyncNowBtn">Pull Cloud Articles</button>
+                    <button type="button" class="btn btn-outline btn-sm" id="supabasePushBtn">Sync Local → Cloud</button>
+                    <button type="button" class="btn btn-danger-outline btn-sm" id="supabaseDisconnectBtn">Disconnect</button>
+                  </div>
+                  <p id="supabaseStatusMsg" class="panel-status" role="status"></p>
+                </form>
+              </div>
+
+              <!-- Admin Split Grid: Editor + Published List -->
+              <div class="admin-grid">
+                <!-- Article Editor Form -->
+                <div class="admin-card">
+                  <div class="admin-card-head">
+                    <h2 class="panel-title" id="editorHeading">Publish New Article</h2>
+                    <button type="button" class="text-btn" id="cancelEditBtn" hidden>Cancel Edit</button>
+                  </div>
+
+                  <form id="articleForm" class="editor-form">
+                    <input type="hidden" id="editingArticleId" />
+
+                    <div class="form-row-2">
+                      <div class="field-group">
+                        <label for="articleLangSelect" class="field-label">Feed Language</label>
+                        <select id="articleLangSelect" class="text-input" required>
+                          <option value="am">አማርኛ (Amharic)</option>
+                          <option value="om">Afaan Oromo</option>
+                        </select>
+                      </div>
+
+                      <div class="field-group">
+                        <label for="articleCategorySelect" class="field-label">Category (1–20)</label>
+                        <select id="articleCategorySelect" class="text-input" required></select>
+                      </div>
+                    </div>
+
+                    <div class="field-group">
+                      <label for="articleSubCategoryInput" class="field-label">Sub-category (Optional — type new or pick existing)</label>
+                      <input
+                        type="text"
+                        id="articleSubCategoryInput"
+                        class="text-input"
+                        list="existingSubCategories"
+                        placeholder="e.g., Cosmological Argument"
+                      />
+                      <datalist id="existingSubCategories"></datalist>
+                    </div>
+
+                    <div class="field-group">
+                      <label for="articleTitleInput" class="field-label">Article Title</label>
+                      <input
+                        type="text"
+                        id="articleTitleInput"
+                        class="text-input"
+                        placeholder="Enter a clear scholarly title"
+                        required
+                      />
+                    </div>
+
+                    <div class="field-group">
+                      <label for="articleImageInput" class="field-label">Image URL (Optional, lazy-loaded)</label>
+                      <input
+                        type="url"
+                        id="articleImageInput"
+                        class="text-input"
+                        placeholder="https://example.com/image.jpg"
+                      />
+                    </div>
+
+                    <div class="field-group">
+                      <div class="label-row">
+                        <label for="articleBodyInput" class="field-label">Article Body</label>
+                        <div class="format-toolbar" role="toolbar" aria-label="Text formatting">
+                          <button type="button" class="fmt-btn" data-fmt="bold" title="Bold">B</button>
+                          <button type="button" class="fmt-btn" data-fmt="italic" title="Italic"><em>I</em></button>
+                          <button type="button" class="fmt-btn" data-fmt="heading" title="Section heading">H2</button>
+                          <button type="button" class="fmt-btn" data-fmt="quote" title="Blockquote">“ ”</button>
+                          <button type="button" class="fmt-btn" data-fmt="list" title="Bullet list">• List</button>
+                        </div>
+                      </div>
+                      <textarea
+                        id="articleBodyInput"
+                        class="text-input body-textarea"
+                        rows="12"
+                        placeholder="Write your article here. Blank lines create paragraphs. Use **bold**, *italic*, ## headings, > quotes, or - lists."
+                        required
+                      ></textarea>
+                    </div>
+
+                    <div class="editor-actions">
+                      <button type="submit" class="btn btn-emerald" id="publishArticleBtn">Publish Article</button>
+                      <button type="button" class="btn btn-outline" id="previewDraftBtn">Preview</button>
+                    </div>
+                  </form>
+                </div>
+
+                <!-- Published Articles Manager -->
+                <div class="admin-card">
+                  <div class="admin-card-head">
+                    <h2 class="panel-title">Published Articles</h2>
+                    <div class="segmented" role="group" aria-label="Filter admin articles by language">
+                      <button type="button" class="seg-btn is-active" data-admin-filter="all">All</button>
+                      <button type="button" class="seg-btn" data-admin-filter="am">አማ</button>
+                      <button type="button" class="seg-btn" data-admin-filter="om">Oro</button>
+                    </div>
+                  </div>
+                  <div id="adminArticlesList" class="admin-articles-list"></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Scholarly Footer -->
+          <footer class="site-footer">
+            <div class="footer-row">
+              <div class="footer-credit">
+                <span class="footer-author">© 2026 Ras Mohammed</span>
+                <span class="footer-sep" aria-hidden="true">·</span>
+                <span data-i18n="footerTagline">Authored &amp; built by Ras Mohammed</span>
+              </div>
+              <div class="footer-links">
+                <a href="http://linkin1.com/Rasmohammed" target="_blank" rel="noopener noreferrer" class="footer-link">
+                  linkin1.com/Rasmohammed
+                </a>
+                <a href="#admin" class="footer-lock-link" id="footerAdminLink" title="Admin Dashboard" aria-label="Open Admin Dashboard">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="4" y="11" width="16" height="10" rx="2"></rect>
+                    <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </footer>
+        </div>
+      </main>
+    </div>
+
+    <!-- Article Reading Drawer / Modal -->
+    <div class="reader-overlay" id="readerOverlay" hidden aria-hidden="true">
+      <div class="reader-backdrop" id="readerBackdrop"></div>
+      <article class="reader-sheet" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+        <div class="reader-progress" id="readerProgress"></div>
+        <div class="reader-toolbar">
+          <div class="reader-meta-top" id="readerMetaTop"></div>
+          <div class="reader-toolbar-actions">
+            <button type="button" class="reader-icon-btn" id="readerFontDecBtn" title="Decrease text size" aria-label="Decrease text size">A-</button>
+            <button type="button" class="reader-icon-btn" id="readerFontIncBtn" title="Increase text size" aria-label="Increase text size">A+</button>
+            <button type="button" class="reader-icon-btn" id="readerCloseBtn" aria-label="Close article">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <path d="M18 6L6 18M6 6l12 12"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="reader-scroll" id="readerScroll">
+          <div class="reader-content">
+            <div class="reader-cover" id="readerCover" hidden></div>
+            <h1 class="reader-title" id="readerTitle"></h1>
+            <div class="reader-byline" id="readerByline"></div>
+            <div class="reader-divider"></div>
+            <div class="reader-body" id="readerBody"></div>
+            <div class="reader-footer-note">
+              <span>Ras Mohammed · @rasmohammed1</span>
+              <a href="http://linkin1.com/Rasmohammed" target="_blank" rel="noopener noreferrer">Official Hub</a>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Subtle Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <!-- Core Script (deferred for fast first paint) -->
+    <script src="./app.js" defer></script>
+  </body>
+</html>

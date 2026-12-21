@@ -1,0 +1,6 @@
+{
+  "name": "Ras Mohammed — Logic, Philosophy & Comparative Religion",
+  "description": "A trilingual scholarly article and Q&A platform by Ras Mohammed (@rasmohammed1) proving God's existence through logic, philosophy, comparative religion, and scriptural analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
